@@ -3,8 +3,8 @@
   "Trivy": {
     "Version": "0.69.3"
   },
-  "ReportID": "01a2579b-e572-7225-8a1b-9937422a95fd",
-  "CreatedAt": "2026-12-08T21:42:44.338142472Z",
+  "ReportID": "01a25d5a-c059-7623-ba5d-2c40814e8367",
+  "CreatedAt": "2026-12-10T00:29:18.297403772Z",
   "ArtifactID": "sha256:3c52dd4e20111c6f7950b675fd6ca75ada214b33c95c448b9e956372635fc8ea",
   "ArtifactName": "liquibase/liquibase:4.29.0",
   "ArtifactType": "container_image",
@@ -10864,6 +10864,92 @@
           "LastModifiedDate": "2026-12-03T21:17:53.297Z"
         },
         {
+          "VulnerabilityID": "CVE-2026-136270",
+          "PkgID": "libc-bin@2.35-0ubuntu3.8",
+          "PkgName": "libc-bin",
+          "PkgIdentifier": {
+            "PURL": "pkg:deb/ubuntu/libc-bin@2.35-0ubuntu3.8?arch=amd64\u0026distro=ubuntu-22.04",
+            "UID": "998dabdfdc24f3af"
+          },
+          "InstalledVersion": "2.35-0ubuntu3.8",
+          "FixedVersion": "2.35-0ubuntu3.19",
+          "Status": "fixed",
+          "Layer": {
+            "Digest": "sha256:9b857f539cb142c9aa2201a17bb8e1cd5cf12edd4a65adf5732fe9f4343964cf",
+            "DiffID": "sha256:931b7ff0cb6f494b27d31a4cbec3efe62ac54676add9c7469560302f1541ecaf"
+          },
+          "SeveritySource": "ubuntu",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-136270",
+          "DataSource": {
+            "ID": "ubuntu",
+            "Name": "Ubuntu CVE Tracker",
+            "URL": "https://git.launchpad.net/ubuntu-cve-tracker"
+          },
+          "Fingerprint": "sha256:75b044aaf470b181a5ef009d0d46a2cff4a20853bd7e5240fe22d7976fcba5c3",
+          "Title": "The OUTPUT_CHARSET environment variable is not sanitized and is passed ...",
+          "Description": "The OUTPUT_CHARSET environment variable is not sanitized and is passed to AT_SECURE programs in the GNU C Library versions from 2.2 to 2.44, which may allow an attacker to pass a crafted value for the environment variable, resulting in a privilege escalation.\n\nThe attacker must have access to influence the environment on the target system to exploit this, and must also have access to execute standard setuid programs on that system.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-184",
+            "CWE-270"
+          ],
+          "VendorSeverity": {
+            "ubuntu": 3
+          },
+          "References": [
+            "https://inbox.sourceware.org/libc-announce/14206363-8258-4547-8671-2bba7a6f0067@gotplt.org/T/#u",
+            "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0033;hb=HEAD",
+            "https://sourceware.org/git/?p=glibc.git;a=commitdiff;h=360590d3b2339f1418e82806c334a3dffc7313e7",
+            "https://ubuntu.com/security/notices/USN-9730-1",
+            "https://www.cve.org/CVERecord?id=CVE-2026-136270"
+          ],
+          "PublishedDate": "2026-12-08T18:22:36.737Z",
+          "LastModifiedDate": "2026-12-08T18:22:36.737Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-136270",
+          "PkgID": "libc6@2.35-0ubuntu3.8",
+          "PkgName": "libc6",
+          "PkgIdentifier": {
+            "PURL": "pkg:deb/ubuntu/libc6@2.35-0ubuntu3.8?arch=amd64\u0026distro=ubuntu-22.04",
+            "UID": "d235387a7aad2144"
+          },
+          "InstalledVersion": "2.35-0ubuntu3.8",
+          "FixedVersion": "2.35-0ubuntu3.19",
+          "Status": "fixed",
+          "Layer": {
+            "Digest": "sha256:9b857f539cb142c9aa2201a17bb8e1cd5cf12edd4a65adf5732fe9f4343964cf",
+            "DiffID": "sha256:931b7ff0cb6f494b27d31a4cbec3efe62ac54676add9c7469560302f1541ecaf"
+          },
+          "SeveritySource": "ubuntu",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-136270",
+          "DataSource": {
+            "ID": "ubuntu",
+            "Name": "Ubuntu CVE Tracker",
+            "URL": "https://git.launchpad.net/ubuntu-cve-tracker"
+          },
+          "Fingerprint": "sha256:5b7d66bf3f52796dccf99d0ca3d2778a07788a8365d84e7f33334f73f188c036",
+          "Title": "The OUTPUT_CHARSET environment variable is not sanitized and is passed ...",
+          "Description": "The OUTPUT_CHARSET environment variable is not sanitized and is passed to AT_SECURE programs in the GNU C Library versions from 2.2 to 2.44, which may allow an attacker to pass a crafted value for the environment variable, resulting in a privilege escalation.\n\nThe attacker must have access to influence the environment on the target system to exploit this, and must also have access to execute standard setuid programs on that system.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-184",
+            "CWE-270"
+          ],
+          "VendorSeverity": {
+            "ubuntu": 3
+          },
+          "References": [
+            "https://inbox.sourceware.org/libc-announce/14206363-8258-4547-8671-2bba7a6f0067@gotplt.org/T/#u",
+            "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0033;hb=HEAD",
+            "https://sourceware.org/git/?p=glibc.git;a=commitdiff;h=360590d3b2339f1418e82806c334a3dffc7313e7",
+            "https://ubuntu.com/security/notices/USN-9730-1",
+            "https://www.cve.org/CVERecord?id=CVE-2026-136270"
+          ],
+          "PublishedDate": "2026-12-08T18:22:36.737Z",
+          "LastModifiedDate": "2026-12-08T18:22:36.737Z"
+        },
+        {
           "VulnerabilityID": "CVE-2026-45447",
           "PkgID": "libssl3@3.0.2-0ubuntu1.16",
           "PkgName": "libssl3",
@@ -10898,7 +10984,7 @@
             "amazon": 3,
             "azure": 3,
             "julia": 3,
-            "oracle-oval": 2,
+            "oracle-oval": 3,
             "photon": 3,
             "redhat": 3,
             "rocky": 3,
@@ -10981,7 +11067,7 @@
             "https://github.com/openssl/security/commit/a541ae8bfe849a30cc885e8780715c0f488e496c",
             "https://github.com/openssl/security/commit/c505d7559da5d5f9f2c3913c6883a5562ce7273e",
             "https://linux.oracle.com/cve/CVE-2026-45447.html",
-            "https://linux.oracle.com/errata/ELSA-2026-50379.html",
+            "https://linux.oracle.com/errata/ELSA-2026-58563.html",
             "https://nvd.nist.gov/vuln/detail/CVE-2026-45447",
             "https://openssl-library.org/news/secadv/20260609.txt",
             "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-45447.json",
@@ -11071,6 +11157,49 @@
           "LastModifiedDate": "2026-11-10T13:19:41.003Z"
         },
         {
+          "VulnerabilityID": "CVE-2026-136270",
+          "PkgID": "locales@2.35-0ubuntu3.8",
+          "PkgName": "locales",
+          "PkgIdentifier": {
+            "PURL": "pkg:deb/ubuntu/locales@2.35-0ubuntu3.8?arch=all\u0026distro=ubuntu-22.04",
+            "UID": "c76bfc8a09bbe9c4"
+          },
+          "InstalledVersion": "2.35-0ubuntu3.8",
+          "FixedVersion": "2.35-0ubuntu3.19",
+          "Status": "fixed",
+          "Layer": {
+            "Digest": "sha256:708ff3b02f8b7b7711302f65e71cb2abbb60946f996f61dec11ce5788fc08f11",
+            "DiffID": "sha256:6b55d85ee844ac1096379dafa9837432ea986dc7b35af93798aaae7938a042b8"
+          },
+          "SeveritySource": "ubuntu",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-136270",
+          "DataSource": {
+            "ID": "ubuntu",
+            "Name": "Ubuntu CVE Tracker",
+            "URL": "https://git.launchpad.net/ubuntu-cve-tracker"
+          },
+          "Fingerprint": "sha256:c4d76aa83304a2ca84b5d692d998eccf119885295a31d768402203db2836715a",
+          "Title": "The OUTPUT_CHARSET environment variable is not sanitized and is passed ...",
+          "Description": "The OUTPUT_CHARSET environment variable is not sanitized and is passed to AT_SECURE programs in the GNU C Library versions from 2.2 to 2.44, which may allow an attacker to pass a crafted value for the environment variable, resulting in a privilege escalation.\n\nThe attacker must have access to influence the environment on the target system to exploit this, and must also have access to execute standard setuid programs on that system.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-184",
+            "CWE-270"
+          ],
+          "VendorSeverity": {
+            "ubuntu": 3
+          },
+          "References": [
+            "https://inbox.sourceware.org/libc-announce/14206363-8258-4547-8671-2bba7a6f0067@gotplt.org/T/#u",
+            "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0033;hb=HEAD",
+            "https://sourceware.org/git/?p=glibc.git;a=commitdiff;h=360590d3b2339f1418e82806c334a3dffc7313e7",
+            "https://ubuntu.com/security/notices/USN-9730-1",
+            "https://www.cve.org/CVERecord?id=CVE-2026-136270"
+          ],
+          "PublishedDate": "2026-12-08T18:22:36.737Z",
+          "LastModifiedDate": "2026-12-08T18:22:36.737Z"
+        },
+        {
           "VulnerabilityID": "CVE-2026-45447",
           "PkgID": "openssl@3.0.2-0ubuntu1.16",
           "PkgName": "openssl",
@@ -11105,7 +11234,7 @@
             "amazon": 3,
             "azure": 3,
             "julia": 3,
-            "oracle-oval": 2,
+            "oracle-oval": 3,
             "photon": 3,
             "redhat": 3,
             "rocky": 3,
@@ -11188,7 +11317,7 @@
             "https://github.com/openssl/security/commit/a541ae8bfe849a30cc885e8780715c0f488e496c",
             "https://github.com/openssl/security/commit/c505d7559da5d5f9f2c3913c6883a5562ce7273e",
             "https://linux.oracle.com/cve/CVE-2026-45447.html",
-            "https://linux.oracle.com/errata/ELSA-2026-50379.html",
+            "https://linux.oracle.com/errata/ELSA-2026-58563.html",
             "https://nvd.nist.gov/vuln/detail/CVE-2026-45447",
             "https://openssl-library.org/news/secadv/20260609.txt",
             "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-45447.json",
