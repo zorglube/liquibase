@@ -3,8 +3,8 @@
   "Trivy": {
     "Version": "0.69.3"
   },
-  "ReportID": "01a25d5d-dd41-71d8-94d7-0d2a22b1e546",
-  "CreatedAt": "2026-12-10T00:32:42.305122487Z",
+  "ReportID": "01a26310-6de4-7d37-9de3-0eff1781460a",
+  "CreatedAt": "2026-12-11T03:05:50.820867813Z",
   "ArtifactID": "sha256:6bf8ced85545f8130d2d7dde00ccbcf73b320cddb178b496f7d5a05fb85480ad",
   "ArtifactName": "liquibase/liquibase:4.1",
   "ArtifactType": "container_image",
@@ -14024,7 +14024,7 @@
             "CWE-415"
           ],
           "VendorSeverity": {
-            "amazon": 2,
+            "amazon": 3,
             "bitnami": 3,
             "cbl-mariner": 3,
             "julia": 3,
@@ -15390,7 +15390,7 @@
             "CWE-415"
           ],
           "VendorSeverity": {
-            "amazon": 2,
+            "amazon": 3,
             "bitnami": 3,
             "cbl-mariner": 3,
             "julia": 3,
@@ -19337,7 +19337,7 @@
           ],
           "VendorSeverity": {
             "alma": 2,
-            "amazon": 2,
+            "amazon": 3,
             "azure": 3,
             "cbl-mariner": 3,
             "julia": 3,
@@ -22455,7 +22455,7 @@
           ],
           "VendorSeverity": {
             "alma": 2,
-            "amazon": 2,
+            "amazon": 3,
             "azure": 3,
             "cbl-mariner": 3,
             "julia": 3,
@@ -23839,6 +23839,7 @@
           "VendorSeverity": {
             "ghsa": 4,
             "nvd": 4,
+            "oracle-oval": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -23865,6 +23866,8 @@
             "https://github.com/h2database/h2database/security/advisories/GHSA-h376-j262-vhq6",
             "https://jfrog.com/blog/the-jndi-strikes-back-unauthenticated-rce-in-h2-database-console",
             "https://jfrog.com/blog/the-jndi-strikes-back-unauthenticated-rce-in-h2-database-console/",
+            "https://linux.oracle.com/cve/CVE-2021-42392.html",
+            "https://linux.oracle.com/errata/ELSA-2026-500722.html",
             "https://lists.debian.org/debian-lts-announce/2022/02/msg00017.html",
             "https://nvd.nist.gov/vuln/detail/CVE-2021-42392",
             "https://security.netapp.com/advisory/ntap-20220119-0001",
@@ -23915,6 +23918,7 @@
           "VendorSeverity": {
             "ghsa": 4,
             "nvd": 4,
+            "oracle-oval": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -23941,6 +23945,8 @@
             "https://github.com/h2database/h2database/security/advisories/GHSA-h376-j262-vhq6",
             "https://jfrog.com/blog/the-jndi-strikes-back-unauthenticated-rce-in-h2-database-console",
             "https://jfrog.com/blog/the-jndi-strikes-back-unauthenticated-rce-in-h2-database-console/",
+            "https://linux.oracle.com/cve/CVE-2021-42392.html",
+            "https://linux.oracle.com/errata/ELSA-2026-500722.html",
             "https://lists.debian.org/debian-lts-announce/2022/02/msg00017.html",
             "https://nvd.nist.gov/vuln/detail/CVE-2021-42392",
             "https://security.netapp.com/advisory/ntap-20220119-0001",
@@ -23991,6 +23997,7 @@
           "VendorSeverity": {
             "ghsa": 4,
             "nvd": 4,
+            "oracle-oval": 3,
             "redhat": 3,
             "ubuntu": 2
           },
@@ -24018,6 +24025,8 @@
             "https://github.com/h2database/h2database",
             "https://github.com/h2database/h2database/releases/tag/version-2.1.210",
             "https://github.com/h2database/h2database/security/advisories",
+            "https://linux.oracle.com/cve/CVE-2022-23221.html",
+            "https://linux.oracle.com/errata/ELSA-2026-500722.html",
             "https://lists.debian.org/debian-lts-announce/2022/02/msg00017.html",
             "https://nvd.nist.gov/vuln/detail/CVE-2022-23221",
             "https://security.netapp.com/advisory/ntap-20230818-0011",
@@ -24068,6 +24077,7 @@
           "VendorSeverity": {
             "ghsa": 4,
             "nvd": 4,
+            "oracle-oval": 3,
             "redhat": 3,
             "ubuntu": 2
           },
@@ -24095,6 +24105,8 @@
             "https://github.com/h2database/h2database",
             "https://github.com/h2database/h2database/releases/tag/version-2.1.210",
             "https://github.com/h2database/h2database/security/advisories",
+            "https://linux.oracle.com/cve/CVE-2022-23221.html",
+            "https://linux.oracle.com/errata/ELSA-2026-500722.html",
             "https://lists.debian.org/debian-lts-announce/2022/02/msg00017.html",
             "https://nvd.nist.gov/vuln/detail/CVE-2022-23221",
             "https://security.netapp.com/advisory/ntap-20230818-0011",
